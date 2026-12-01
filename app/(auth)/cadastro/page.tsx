@@ -106,6 +106,10 @@ const Cadastro = () => {
         },
       );
 
+      try {
+        localStorage.setItem("sothos:novo-usuario", "1");
+      } catch {}
+
       router.push("/login");
     } catch (erro) {
       setErroGeral(
