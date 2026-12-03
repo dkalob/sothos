@@ -249,8 +249,8 @@ const GrupoSheet = ({
         }
       }}
     >
-      <SheetContent>
-        <SheetHeader>
+      <SheetContent className="flex flex-col">
+        <SheetHeader className="shrink-0">
           <SheetTitle>
             {grupoId ? "Editar Grupo de cliente" : "Adicionar Grupo de cliente"}
           </SheetTitle>
@@ -260,7 +260,7 @@ const GrupoSheet = ({
               : "Preencha todos os campos para cadastrar um grupo de clientes."}
           </SheetDescription>
         </SheetHeader>
-        <div className="grid flex-1 auto-rows-min gap-6 px-4">
+        <div className="grid min-h-0 flex-1 auto-rows-min gap-6 overflow-y-auto px-4">
           <div className="grid gap-3">
             <Field>
               <div className="flex gap-0.5">
@@ -373,7 +373,7 @@ const GrupoSheet = ({
             <FiltroCliente onFiltrosChange={setFiltrosSelecionados} />
           )}
         </div>
-        <SheetFooter>
+        <SheetFooter className="shrink-0">
           <Button onClick={salvarGrupo}>
             {grupoId ? "Salvar alterações" : "Cadastrar grupo"}
           </Button>
